@@ -1,8 +1,6 @@
 # Multi-Level Queue (MLQ) with User-Set Priority
 
-## Abstract
-
-This report details the design and implementation of a Multi-Level Queue (MLQ) scheduler for the `xv6-riscv` operating system. The project replaces the default single-tiered Round Robin scheduler with a three-tiered priority system:
+This repository contains the design and implementation of a Multi-Level Queue (MLQ) scheduler for the `xv6-riscv` operating system. The project replaces the default single-tiered Round Robin scheduler with a three-tiered priority system:
 
 * Priority 0: Round Robin with the shortest preemption time (3-tick slice)
 * Priority 1: Round Robin with a longer preemption time (10-tick slice)
